@@ -30,7 +30,7 @@ PA01 | 1.   Error page display when clicking Notification preferences (Profile -
 TR01 | QA:   1. An ad appears but it can be closed.     Native:     1. G login is not available     2. The map and positioning functions are not available     3. There is a missing GPS pop-up window     4. Review- What to know-Error     5. Setting - Notifications - Nothing display     6. Redirected to GP for native app download
 PI02 | Stopped   HMS IAP in HMS version
 
-
+***
 
 
 
