@@ -14,7 +14,6 @@ Agenda:
 Developer | Issues |
 --- | ---|
 DI01 | 1. Subscription   doesn't work, Continuous Loading 2. Add a friend--scan nearby--a pop-up window prompts you to rely on G   services      3. User Setting - Boosts - No response and keep loading
--- | --
 YA01 | 1. Scan   QR code login is not available
 SI01 | 1.   Display message saying GPS is missing.     2. Location service unable to use, rely on GPS.
 HM01 | 1.   WAP unadapted
