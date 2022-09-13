@@ -6,6 +6,10 @@ We try to meet every week to discuss common issues. Meeting announcements, minut
 
 ***
 
+Date: 9/13/2022 (September 13, 2022)\
+Time: 7:30 PM PST\
+Location: https://futurewei.zoom.us/j/98023411155 \
+
 Date: 9/6/2022 (September 6, 2022)\
 Time: 7:30 PM PST\
 Location: https://futurewei.zoom.us/j/98023411155 \
